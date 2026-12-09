@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lamus — Онлайн-запись в салоны красоты</title>
+  <meta name="description" content="Удобная онлайн-запись в лучший салон красоты вашего города. Выберите услугу, мастера и идеальное время за пару кликов.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">L</div>
+      </a>
+      <nav class="nav">
+        <a href="services.html">Услуги</a>
+        <a href="masters.html">Мастера</a>
+        <a href="booking.html" class="btn-outline">Запись</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero-section">
+    <div class="hero-content">
+      <div class="hero-logo">Lamus</div>
+      <div class="hero-badge">ОНЛАЙН-ЗАПИСЬ 24/7</div>
+      <h1 class="hero-title">Запишитесь на
+процедуру мечты</h1>
+      <p class="hero-desc">
+        Удобная онлайн-запись в лучший салон красоты вашего города.
+
+        Выберите услугу, мастера и идеальное время за пару кликов.
+      </p>
+      <a href="booking.html" class="btn-primary">Записаться</a>
+    </div>
+  </main>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мастера — Lamus</title>
+  <meta name="description" content="Познакомьтесь с командой профессионалов салона красоты Lamus. Опытные косметологи, мастера маникюра и стилисты.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .masters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 12px;
+    }
+    .master-card {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .master-card:hover {
+      transform: translateY(-4px);
+    }
+    .master-photo {
+      height: 200px;
+      background: linear-gradient(135deg, #E8C4A8, #C9A07A);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 48px;
+      font-family: var(--font-serif);
+      font-weight: 500;
+    }
+    .master-info {
+      padding: 22px 20px 28px;
+    }
+    .master-info h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+    .master-info .role {
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+    .master-info p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .master-info .btn-outline {
+      font-size: 13px;
+      padding: 8px 18px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">L</div>
+        <span class="logo-text">Lamus</span>
+      </a>
+      <nav class="nav">
+        <a href="services.html">Услуги</a>
+        <a href="about.html">О нас</a>
+        <a href="masters.html" style="color: var(--accent);">Мастера</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="btn-outline">Запись</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a>  ›  <span>Мастера</span>
+    </div>
+    <h1 class="page-title">Наши мастера</h1>
+    <p style="color: var(--text-secondary); max-width: 640px; margin-bottom: 32px;">
+      Команда Lamus — это сертифицированные специалисты с многолетним опытом. 
+      Каждый мастер постоянно повышает квалификацию и работает только с проверенными материалами.
+    </p>
+
+    <div class="masters-grid">
+      <div class="master-card">
+        <div class="master-photo">АВ</div>
+        <div class="master-info">
+          <h3>Алиса Воронова</h3>
+          <div class="role">Топ-косметолог</div>
+          <p>Стаж 12 лет. Специализируется на anti-age процедурах, уходовых программах и аппаратной косметологии.</p>
+          <a href="booking.html" class="btn-outline">Записаться</a>
+        </div>
+      </div>
+
+      <div class="master-card">
+        <div class="master-photo">МС</div>
+        <div class="master-info">
+          <h3>Марина Соколова</h3>
+          <div class="role">Косметолог</div>
+          <p>Стаж 8 лет. Эксперт по проблемной коже, чисткам и пилингам. Индивидуальный подход к каждому клиенту.</p>
+          <a href="booking.html" class="btn-outline">Записаться</a>
+        </div>
+      </div>
+
+      <div class="master-card">
+        <div class="master-photo">ЕК</div>
+        <div class="master-info">
+          <h3>Елена Кузнецова</h3>
+          <div class="role">Мастер маникюра</div>
+          <p>Стаж 9 лет. Аппаратный маникюр, сложный дизайн, укрепление ногтей. Работает с премиум-материалами.</p>
+          <a href="booking.html" class="btn-outline">Записаться</a>
+        </div>
+      </div>
+
+      <div class="master-card">
+        <div class="master-photo">ДИ</div>
+        <div class="master-info">
+          <h3>Дарья Иванова</h3>
+          <div class="role">Парикмахер-стилист</div>
+          <p>Стаж 10 лет. Сложное окрашивание, тонирование, стрижки и укладки. Создаёт образы под ваш стиль жизни.</p>
+          <a href="booking.html" class="btn-outline">Записаться</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги — Lamus</title>
+  <meta name="description" content="Полный спектр услуг салона красоты Lamus: косметология, массаж, маникюр, уход за волосами и телом.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+ <link rel="stylesheet" href="style.css">
+  <style>
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 12px;
+    }
+    .service-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 28px rgba(61, 43, 31, 0.1);
+    }
+    .service-card .icon-wrap {
+      width: 52px;
+      height: 52px;
+      background: var(--bg-soft);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      color: var(--accent);
+      font-size: 22px;
+    }
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      line-height: 1.55;
+    }
+    .service-card .price {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--accent-dark);
+    }
+    .service-card .duration {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">L</div>
+        <span class="logo-text">Lamus</span>
+      </a>
+      <nav class="nav">
+        <a href="services.html" style="color: var(--accent);">Услуги</a>
+        <a href="about.html">О нас</a>
+        <a href="masters.html">Мастера</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="btn-outline">Запись</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a>  ›  <span>Услуги</span>
+    </div>
+    <h1 class="page-title">Наши услуги</h1>
+    <p style="color: var(--text-secondary); max-width: 640px; margin-bottom: 32px;">
+      В салоне Lamus мы предлагаем профессиональный уход за лицом, телом и волосами. 
+      Все процедуры выполняются сертифицированными мастерами с использованием премиальной косметики.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="icon-wrap">✨</div>
+        <h3>Уход и сияние лица</h3>
+        <p>Комплексный уход: очищение, пилинг, маска и массаж лица. Восстанавливает тон кожи, увлажняет и придаёт здоровое сияние.</p>
+        <div class="price">от 4 500 ₽</div>
+        <div class="duration">60–90 минут</div>
+      </div>
+
+      <div class="service-card">
+        <div class="icon-wrap">💆</div>
+        <h3>Массаж лица и тела</h3>
+        <p>Классический, лимфодренажный и расслабляющий массаж. Снимает напряжение, улучшает кровообращение и тонус мышц.</p>
+        <div class="price">от 3 200 ₽</div>
+        <div class="duration">45–90 минут</div>
+      </div>
+
+      <div class="service-card">
+        <div class="icon-wrap">💅</div>
+        <h3>Маникюр и педикюр</h3>
+        <p>Аппаратный и комбинированный маникюр, покрытие гель-лаком, укрепление гелем, дизайн ногтей. Педикюр с уходом за стопами.</p>
+        <div class="price">от 2 800 ₽</div>
+        <div class="duration">60–120 минут</div>
+      </div>
+
+      <div class="service-card">
+        <div class="icon-wrap">💇</div>
+        <h3>Укладка и окрашивание</h3>
+        <p>Стрижки, укладки, тонирование и сложное окрашивание. Работаем с премиальными брендами красок.</p>
+        <div class="price">от 3 500 ₽</div>
+        <div class="duration">60–180 минут</div>
+      </div><div class="service-card">
+        <div class="icon-wrap">👁️</div>
+        <h3>Брови и ресницы</h3>
+        <p>Коррекция и окрашивание бровей, ламинирование, наращивание ресниц. Создание идеальной формы и объёма.</p>
+        <div class="price">от 1 900 ₽</div>
+        <div class="duration">40–90 минут</div>
+      </div>
+
+      <div class="service-card">
+        <div class="icon-wrap">🌿</div>
+        <h3>Обёртывания и уход за телом</h3>
+        <p>Антицеллюлитные и увлажняющие обёртывания, скрабы, увлажняющие маски для тела. Результат уже после первой процедуры.</p>
+        <div class="price">от 4 000 ₽</div>
+        <div class="duration">60–90 минут</div>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 48px;">
+      <a href="booking.html" class="btn-primary">Записаться на процедуру</a>
+    </div>
+  </main>
+</body>
+</html>
+/* Lamatus Beauty Salon - Main Stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-page: #F8F1EB;
+  --bg-card: #FFFFFF;
+  --bg-hero: #C9B1A0;
+  --bg-soft: #F5EDE6;
+  --bg-date: #F8EFE8;
+  --bg-date-active: #E8D5C4;
+  --accent: #B17A4D;
+  --accent-dark: #8B5A2B;
+  --accent-gradient: linear-gradient(90deg, #D4A574 0%, #B17A4D 50%, #8B5A2B 100%);
+  --text-primary: #3D2B1F;
+  --text-secondary: #6B5344;
+  --text-muted: #9A8575;
+  --text-light: #FFFFFF;
+  --border: #E8D9CC;
+  --border-light: #F0E6DC;
+  --success: #5A9A6A;
+  --success-bg: #E8F5EB;
+  --danger: #C47A7A;
+  --danger-bg: #F8E8E8;
+  --shadow: 0 4px 20px rgba(61, 43, 31, 0.06);
+  --shadow-sm: 0 2px 8px rgba(61, 43, 31, 0.04);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-full: 9999px;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --transition: 0.2s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, .btn {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all var(--transition);
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  width: 100%;
+  background: #fff;
+  color: var(--text-primary);
+  transition: border-color var(--transition);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* ========== HEADER ========== */
+.header {
+  background: #fff;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #E8C4A8, #C9A07A);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.logo-text {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.logo-text span {
+  font-style: italic;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 20px;
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius-full);
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  background: linear-gradient(90deg, #D4A574 0%, #B17A4D 50%, #8B5A2B 100%);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  border: none;
+  box-shadow: 0 4px 12px rgba(139, 90, 43, 0.25);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(139, 90, 43, 0.35);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* ========== LANDING / HERO ========== */
+.hero-section {
+  background: var(--bg-hero) url('hero-bg.jpg') center center / cover no-repeat;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  position: relative;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(201, 177, 160, 0.2);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  text-align: left;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: rgba(255,255,255,0.35);
+  border: 1px solid rgba(255,255,255,0.5);
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+  letter-spacing: 0.3px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #886b4e;
+  margin-bottom: 20px;
+}
+
+.hero-desc {
+  font-size: 17,5px;
+  color: #78634f;
+  margin-bottom: 45px;
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+.hero-logo {
+  font-family: var(--font-serif);
+  font-size: 42px;
+  font-weight: 500;
+  font-style: italic;
+  color: #5C3D2E;
+  margin-bottom: 16px;
+}
+
+/* ========== BOOKING PAGE ========== */
+.page-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+}
+
+.breadcrumb a:hover {
+  color: var(--accent);
+}
+
+.breadcrumb span {
+  color: var(--text-secondary);
+}
+
+.page-title {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 28px;
+  color: var(--text-primary);
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Date picker style */
+.date-picker {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.date-item {
+  width: 48px;
+  height: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-date);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.date-item span.day {
+  font-size: 11px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.date-item span.num {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.date-item:hover {
+  background: var(--bg-date-active);
+}
+
+.date-item.active {
+  background: var(--bg-date-active);
+  border-color: var(--accent);
+}
+
+/* Time slots */
+.time-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.time-slot {
+  padding: 10px 16px;
+  background: var(--bg-date);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+}
+
+.time-slot:hover {
+  background: var(--bg-date-active);
+}
+
+.time-slot.active {
+  background: var(--bg-date-active);
+  border-color: var(--accent);
+  color: var(--accent-dark);
+}
+
+/* Summary card */
+.summary-card {
+  position: sticky;
+  top: 100px;
+}
+
+.summary-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.summary-item .icon {
+  width: 36px;
+  height: 36px;
+  background: var(--bg-soft);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 16px;
+}
+
+.summary-item .label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.summary-item .value {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.summary-divider {
+  height: 1px;
+  background: var(--border-light);
+  margin: 20px 0;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.summary-total .label {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.summary-total
+.price {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.summary-note {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* ========== ADMIN ========== */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-page);
+}
+
+.sidebar {
+  width: 240px;
+  background: #fff;
+  border-right: 1px solid var(--border-light);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px 24px;
+  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 20px;
+}
+
+.sidebar-logo .admin-badge {
+  font-size: 10px;
+  background: var(--accent);
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: all var(--transition);
+}
+
+.sidebar-nav a:hover {
+  background: var(--bg-soft);
+  color: var(--text-primary);
+}
+
+.sidebar-nav a.active {
+  background: var(--bg-soft);
+  color: var(--accent-dark);
+}
+
+.sidebar-nav a svg {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+}
+
+.admin-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-header {
+  background: #fff;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.admin-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-user .info {
+  text-align: right;
+}
+
+.admin-user .name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.admin-user .role {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.admin-user .avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #E8C4A8, #C9A07A);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  overflow: hidden;
+}
+
+.admin-content {
+  padding: 28px;
+  flex: 1;
+}
+
+.admin-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.admin-toolbar h1 {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  padding-left: 40px;
+  width: 240px;
+  background: #fff;
+  border-radius: var(--radius-full);
+}
+
+.search-box svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  width: 16px;
+  height: 16px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 500;
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.filter-btn:hover:not(.active) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.table-card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: var(--bg-soft);
+}
+
+th {
+  text-align: left;
+  padding: 14px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+td {
+  padding: 16px 18px;
+  font-size: 14px;
+  border-top: 1px solid var(--border-light);
+  color: var(--text-primary);
+}
+
+td.name {
+  font-weight: 500;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status.active {
+  background: var(--success-bg);
+  color:
+  var(--success);
+}
+
+.status.inactive {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  border-top: 1px solid var(--border-light);
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pagination button {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text-secondary);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagination button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.pagination button:hover:not(.active) {
+  border-color: var(--accent);
+}
+
+/* Results count */
+.results-count {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Responsive */
+max-width: 900px {
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+  .summary-card {
+    position: static;
+  }
+  .hero-title {
+    font-size: 36px;
+  }
+  .sidebar {
+    display: none;
+  }
+  .nav {
+    gap: 16px;
+  }
+}
+
+max-width: 600px {
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .nav {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .page-title {
+    font-size: 26px;
+  }
+  .admin-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .search-box input {
+    width: 100%;
+  }
+}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Lamus</title>
+  <meta name="description" content="О салоне красоты Lamus. Наша философия, ценности и подход к красоте.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">L</div>
+        <span class="logo-text">Lamus</span>
+      </a>
+      <nav class="nav">
+        <a href="services.html">Услуги</a>
+        <a href="about.html" style="color: var(--accent);">О нас</a>
+        <a href="masters.html">Мастера</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="btn-outline">Запись</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a>  ›  <span>О нас</span>
+    </div>
+    <h1 class="page-title">О салоне Lamus</h1>
+
+    <div class="card" style="max-width: 800px;">
+      <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 20px;">
+        <strong>Lamus</strong> — это пространство заботы о себе, где красота сочетается с комфортом и профессионализмом. 
+        Мы создали салон, в котором каждый гость чувствует себя особенным.
+      </p>
+      <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 20px;">
+        Наша команда объединяет лучших специалистов города: косметологов, мастеров ногтевого сервиса, стилистов и специалистов по уходу за телом. 
+        Мы работаем только с сертифицированной косметикой премиум-класса и постоянно следим за новыми тенденциями в индустрии красоты.
+      </p>
+      <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 28px;">
+        Онлайн-запись 24/7 позволяет выбрать удобное время без звонков и ожидания. 
+        Просто выберите услугу, мастера и время — и приходите наслаждаться результатом.
+      </p>
+
+      <h2 style="font-family: var(--font-serif); font-size: 22px; margin-bottom: 16px;">Наши принципы</h2>
+      <ul style="list-style: none; padding: 0;">
+        <li style="padding: 10px 0; border-bottom: 1px solid var(--border-light); font-size: 15px; color: var(--text-secondary);">
+          ✓ Индивидуальный подход к каждому клиенту
+        </li>
+        <li style="padding: 10px 0; border-bottom: 1px solid var(--border-light); font-size: 15px; color: var(--text-secondary);">
+          ✓ Только проверенные материалы и оборудование
+        </li>
+        <li style="padding: 10px 0; border-bottom: 1px solid var(--border-light); font-size: 15px; color: var(--text-secondary);">
+          ✓ Прозрачные цены без скрытых доплат
+        </li>
+        <li style="padding: 10px 0; font-size: 15px; color: var(--text-secondary);">
+          ✓ Комфортная атмосфера и внимание к деталям
+        </li>
+      </ul>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="booking.html" class="btn-primary">Записаться онлайн</a>
+    </div>
+  </main>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запись на процедуру — Lamus</title>
+  <meta name="description" content="Запишитесь на процедуру в салоне красоты Lamatus. Выберите услугу, мастера, дату и время.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">L</div>
+        <span class="logo-text">Lamus</span>
+      </a>
+      <nav class="nav">
+        <a href="services.html">Услуги</a>
+        <a href="about.html">О нас</a>
+        <a href="masters.html">Мастера</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a>  ›  <span>Запись на процедуру</span>
+    </div>
+    <h1 class="page-title">Запись на процедуру</h1>
+
+    <div class="booking-grid">
+      <!-- Left: Form -->
+      <div class="card">
+        <h2 class="card-title">Детали визита</h2>
+
+        <div class="form-group">
+          <label for="service">Выберите услугу</label>
+          <select id="service" name="service">
+            <option value="face-care" selected>Косметология — Уход и сияние лица</option>
+            <option value="massage">Массаж лица и тела</option>
+            <option value="manicure">Маникюр и педикюр</option>
+            <option value="hair">Укладка и окрашивание волос</option>
+            <option value="brows">Брови и ресницы</option>
+            <option value="body">Обёртывания и уход за телом</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="master">Выберите мастера</label>
+          <select id="master" name="master">
+            <option value="alisa" selected>Алиса Воронова (Топ-Косметолог)</option>
+            <option value="marina">Марина Соколова (Косметолог)</option>
+            <option value="elena">Елена Кузнецова (Мастер маникюра)</option>
+            <option value="daria">Дарья Иванова (Парикмахер-стилист)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Выберите дату</label>
+          <div class="date-picker" id="datePicker">
+            <div class="date-item" data-date="12">
+              <span class="day">Пн</span>
+              <span class="num">12</span>
+            </div>
+            <div class="date-item" data-date="13">
+              <span class="day">Вт</span>
+              <span class="num">13</span>
+            </div>
+            <div class="date-item active" data-date="14">
+              <span class="day">Ср</span>
+              <span class="num">14</span>
+            </div>
+            <div class="date-item" data-date="15">
+              <span class="day">Чт</span>
+              <span class="num">15</span>
+            </div>
+            <div class="date-item" data-date="16">
+              <span class="day">Пт</span>
+              <span class="num">16</span>
+            </div>
+            <div class="date-item" data-date="17">
+              <span class="day">Сб</span>
+              <span class="num">17</span>
+            </div>
+            <div class="date-item" data-date="18">
+              <span class="day">Вс</span>
+              <span class="num">18</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Выберите время</label>
+          <div class="time-slots" id="timeSlots">
+            <div class="time-slot">09:00</div>
+            <div class="time-slot">10:00</div>
+            <div class="time-slot">11:00</div>
+            <div class="time-slot active">12:30</div>
+            <div class="time-slot">14:00</div>
+            <div class="time-slot">15:00</div>
+            <div class="time-slot">16:30</div>
+            <div class="time-slot">18:00</div>
+            <div class="time-slot">19:00</div>
+          </div>
+        </div>
+
+        <hr style="border: none; border-top: 1px solid var(--border-light); margin: 28px 0;">
+
+        <h2 class="card-title">Контактные данные</h2>
+
+        <div class="form-group">
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" name="name" placeholder="Введите ваше имя">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00">
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Комментарий к записи</label>
+          <textarea id="comment" name="comment" rows="3" placeholder="Особые пожелания или детали для мастера..."></textarea>
+        </div>
+      </div>
+
+      <!-- Right: Summary -->
+      <div class="card summary-card">
+        <h2 class="card-title">Ваша запись</h2>
+
+        <div class="summary-item">
+          <div class="icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div>
+            <div class="label">Услуга</div>
+            <div class="value" id="sumService">Уход и сияние лица</div>
+          </div>
+        </div>
+
+        <div class="summary-item">
+          <div class="icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <div>
+            <div class="label">Мастер</div>
+            <div class="value" id="sumMaster">Алиса Воронова</div>
+          </div>
+        </div>
+
+        <div class="summary-item">
+          <div class="icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div>
+            <div class="label">Дата и время</div>
+            <div class="value" id="sumDateTime">14 Мая 2026, в 12:30</div>
+          </div>
+        </div>
+
+        <div class="summary-divider"></div>
+
+        <div class="summary-total">
+          <span class="label">Итого к оплате:</span>
+          <span class="price">4 500 ₽</span>
+        </div>
+
+        <button type="button" class="btn-primary" style="width: 100%;" onclick="alert('Запись подтверждена! Мы отправим напоминание на ваш телефон.')">Подтвердить запись</button>
+        <p class="summary-note">Нажимая кнопку, вы соглашаетесь с условиями оферты</p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll('.date-item').forEach(item => {
+      item.addEventListener('click', () => {
+        document.querySelectorAll('.date-item').forEach(d => d.classList.remove('active'));
+        item.classList.add('active');
+        const day = item.querySelector('.num').textContent;
+        document.getElementById('sumDateTime').textContent = day + ' Мая 2026, в ' + 
+          (document.querySelector('.time-slot.active')?.textContent || '12:30');
+      });
+    });
+
+    document.querySelectorAll('.time-slot').forEach(slot => {
+      slot.addEventListener('click', () => {
+        document.querySelectorAll('.time-slot').forEach(t => t.classList.remove('active'));
+        slot.classList.add('active');
+        const day = document.querySelector('.date-item.active .num')?.textContent || '14';
+        document.getElementById('sumDateTime').textContent = day + ' Мая 2026, в ' + slot.textContent;
+      });
+    });
+
+    document.getElementById('service').addEventListener('change', function() {
+      const text = this.options[this.selectedIndex].text.split('—')[1]?.trim() || this.options[this.selectedIndex].text;
+      document.getElementById('sumService').textContent = text;
+    });document.getElementById('master').addEventListener('change', function() {
+      const text = this.options[this.selectedIndex].text.split('(')[0].trim();
+      document.getElementById('sumMaster').textContent = text;
+    });
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Lamus</title>
+  <meta name="description" content="Контакты салона красоты Lamus. Адрес, телефон, режим работы и как добраться.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">L</div>
+        <span class="logo-text">Lamus</span>
+      </a>
+      <nav class="nav">
+        <a href="services.html">Услуги</a>
+        <a href="about.html">О нас</a>
+        <a href="masters.html">Мастера</a>
+        <a href="contacts.html" style="color: var(--accent);">Контакты</a>
+        <a href="booking.html" class="btn-outline">Запись</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a>  ›  <span>Контакты</span>
+    </div>
+    <h1 class="page-title">Контакты</h1>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 900px;">
+      <div class="card">
+        <h2 class="card-title">Как с нами связаться</h2>
+        
+        <div style="margin-bottom: 20px;">
+          <div style="font-size: 13px; color: var(--text-muted); margin-bottom: 4px;">Адрес</div>
+          <div style="font-weight: 500;">г. Барнаул, ул. Ленина, д. 12, стр. 1</div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <div style="font-size: 13px; color: var(--text-muted); margin-bottom: 4px;">Телефон</div>
+          <div style="font-weight: 500;">+7 (495) 123-45-67</div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <div style="font-size: 13px; color: var(--text-muted); margin-bottom: 4px;">Email</div>
+          <div style="font-weight: 500;">lamus@gmail.com</div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <div style="font-size: 13px; color: var(--text-muted); margin-bottom: 4px;">Режим работы</div>
+          <div style="font-weight: 500;">Пн–Вс: 10:00 – 21:00</div>
+          <div style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;">Онлайн-запись доступна круглосуточно</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Напишите нам</h2>
+        <form onsubmit="event.preventDefault(); alert('Спасибо! Мы свяжемся с вами в ближайшее время.');">
+          <div class="form-group">
+            <label for="c-name">Имя</label>
+            <input type="text" id="c-name" required placeholder="Ваше имя">
+          </div>
+          <div class="form-group">
+            <label for="c-phone">Телефон</label>
+            <input type="tel" id="c-phone" required placeholder="+7 (___) ___-__-__">
+          </div>
+          <div class="form-group">
+            <label for="c-msg">Сообщение</label>
+            <textarea id="c-msg" rows="4" placeholder="Ваш вопрос или пожелание..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%;">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
